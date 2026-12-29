@@ -1,0 +1,39 @@
+body { font-family: Arial, sans-serif; background: #fff0f5; color: #5a3a46; margin: 0; }
+.nav { background: #f48fb1; padding: 12px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.nav .brand { color: #fff; font-weight: bold; margin-right: 16px; }
+.nav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+.nav a:hover { background: #ec6a9c; }
+.nav .spasi { flex: 1; }
+.nav .user { color: #fff; font-size: 13px; }
+.wrap { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h2 { color: #d6578a; }
+.box { background: #fff; border: 1px solid #f4cddd; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(236,127,169,.15); }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th { background: #f8bbd0; padding: 10px; border: 1px solid #f4cddd; text-align: left; }
+td { padding: 8px 10px; border: 1px solid #f4cddd; }
+tfoot td { background: #fde4ee; font-weight: bold; }
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+input, select { padding: 7px; border: 1px solid #f4a9c4; border-radius: 6px; background: #fffafc; font-size: 14px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; margin-bottom: 4px; font-weight: bold; }
+.field input, .field select { width: 100%; max-width: 360px; box-sizing: border-box; }
+.btn { display: inline-block; padding: 8px 14px; border: none; border-radius: 8px; background: #f48fb1; color: #fff; cursor: pointer; text-decoration: none; font-size: 14px; }
+.btn:hover { background: #ec6a9c; }
+.btn-soft { background: #f8bbd0; color: #5a3a46; }
+.btn-soft:hover { background: #f4a9c4; }
+.btn-danger { background: #e57373; }
+.alert { padding: 10px 14px; border-radius: 8px; margin-bottom: 16px; background: #fde4ee; border: 1px solid #f4a9c4; }
+.alert-error { background: #ffe0e0; border-color: #e57373; }
+.cards { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+.card { background: #fff; border: 1px solid #f4cddd; border-radius: 10px; padding: 12px 18px; }
+.card small { display: block; color: #a06a80; }
+.login-box { max-width: 380px; margin: 40px auto; }
+.struk { max-width: 380px; margin: 0 auto; font-family: 'Courier New', monospace; font-size: 13px; }
+.struk .garis { border-top: 1px dashed #000; margin: 8px 0; }
+@media print {
+    body { background: #fff; }
+    .no-print, .nav { display: none !important; }
+    .wrap { margin: 0; max-width: 100%; }
+    .box { border: none; box-shadow: none; padding: 0; }
+}
